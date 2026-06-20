@@ -14,14 +14,14 @@ class HomeScreen extends StatelessWidget {
           padding: const EdgeInsets.all(8.0),
           child: Column(
             spacing: 20,
-            mainAxisAlignment: MainAxisAlignment.center,
+            mainAxisAlignment: MainAxisAlignment.spaceAround,
             crossAxisAlignment: CrossAxisAlignment.center,
             children: [
               Text(
                 "Hi, I'm Hasnat",
                 style: GoogleFonts.b612(
                   fontWeight: FontWeight.bold,
-                  fontSize: 40,
+                  fontSize: 70,
                 ),
               ),
               Row(
@@ -50,36 +50,84 @@ class HomeScreen extends StatelessWidget {
                         height: 120,
                         width: 150,
                         child: HeroContainer(
-                          hccolor: Colors.lightGreenAccent,
-                          hch1: '6+',
-                          hch2: 'Months Experience',
+                          bgherocontainercolor: const Color.fromARGB(
+                            255,
+                            251,
+                            226,
+                            194,
+                          ),
+                          heroch1: '6+',
+                          heroch2: 'Months Experience',
+                          borderheroccolor: const Color.fromARGB(
+                            255,
+                            241,
+                            194,
+                            129,
+                          ),
+                          textherocolor: Colors.deepOrange,
                         ),
                       ),
                       SizedBox(
                         height: 120,
                         width: 150,
                         child: HeroContainer(
-                          hccolor: Colors.lightBlueAccent,
-                          hch1: '6+',
-                          hch2: 'Months Experience',
+                          bgherocontainercolor: const Color.fromARGB(
+                            255,
+                            191,
+                            212,
+                            248,
+                          ),
+                          heroch1: '6+',
+                          heroch2: 'Months Experience',
+                          borderheroccolor: const Color.fromARGB(
+                            255,
+                            160,
+                            223,
+                            252,
+                          ),
+                          textherocolor: Colors.blueAccent,
                         ),
                       ),
                       SizedBox(
                         height: 120,
                         width: 150,
                         child: HeroContainer(
-                          hccolor: Colors.lightGreenAccent,
-                          hch1: '6+',
-                          hch2: 'Months Experience',
+                          bgherocontainercolor: const Color.fromARGB(
+                            255,
+                            215,
+                            239,
+                            188,
+                          ),
+                          heroch1: '6+',
+                          heroch2: 'Months Experience',
+                          borderheroccolor: const Color.fromARGB(
+                            255,
+                            176,
+                            240,
+                            178,
+                          ),
+                          textherocolor: Colors.green,
                         ),
                       ),
                       SizedBox(
                         height: 120,
                         width: 150,
                         child: HeroContainer(
-                          hccolor: Colors.lightGreenAccent,
-                          hch1: '6+',
-                          hch2: 'Months Experience',
+                          bgherocontainercolor: const Color.fromARGB(
+                            255,
+                            204,
+                            188,
+                            248,
+                          ),
+                          heroch1: '6+',
+                          heroch2: 'Months Experience',
+                          borderheroccolor: const Color.fromARGB(
+                            255,
+                            230,
+                            171,
+                            241,
+                          ),
+                          textherocolor: Colors.deepPurpleAccent,
                         ),
                       ),
                     ],
@@ -88,6 +136,19 @@ class HomeScreen extends StatelessWidget {
               ),
               Text('Work Experience'),
               Divider(thickness: 1),
+              Text(
+                'UNDER DEVELOPMENT\n LAST UPDATED: 20/06/2026\n Dont worry im busy learning will come back to complete. just hold on.',
+              ),
+              Text("Today Time: ${DateTime.now().toString()}"),
+              Container(
+                child: Row(
+                  children: [
+                    Text(
+                      'Copyright © 2026 Syed HASNAT ALI. All Rights Reserved.',
+                    ),
+                  ],
+                ),
+              ),
             ],
           ),
         ),

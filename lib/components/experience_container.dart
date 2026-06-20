@@ -23,7 +23,7 @@ class ExperienceContainer extends StatelessWidget {
               children: [
                 Row(
                   children: [
-                    Text('Software Engineer'),
+                    SelectableText('Software Engineer'),
                     Container(
                       decoration: BoxDecoration(
                         borderRadius: BorderRadius.circular(20),
