@@ -140,13 +140,10 @@ class HomeScreen extends StatelessWidget {
                 'UNDER DEVELOPMENT\n LAST UPDATED: 20/06/2026\n Dont worry im busy learning will come back to complete. just hold on.',
               ),
               Text("Today Time: ${DateTime.now().toString()}"),
+              Divider(height: 1),
               Container(
-                child: Row(
-                  children: [
-                    Text(
-                      'Copyright © 2026 Syed HASNAT ALI. All Rights Reserved.',
-                    ),
-                  ],
+                child: Text(
+                  'Copyright © 2026 Syed HASNAT ALI. All Rights Reserved.',
                 ),
               ),
             ],
